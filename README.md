@@ -1,6 +1,6 @@
-# Value Proposition Studio
+# Template for website
 
-A browser-based workspace for drafting, comparing, and prioritizing value propositions. Canvas entries are saved in the browser's local storage.
+A functional website. 
 
 ## Format the project
 
