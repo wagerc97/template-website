@@ -29,3 +29,9 @@ Use a concise imperative summary such as `feat(web): Add project overview page`.
 ## Configuration and Content
 
 Review `js/script.js` before changing contact-form behavior. Contact email, form endpoint, and social links are configured there. Keep public privacy and Impressum copy aligned with the actual hosting, data handling, and site operator details; do not invent missing legal or contact information.
+
+## Plan Mode User Input
+- In Plan mode, ask me about all important design decisions before writing a plan.
+- Always use the blocking `request_user_input` tool (never `request_user_input_async`).
+- If the blocking question tool is unavailable or fails, ask your questions directly in chat and end your turn with the decision pending.
+- Never assume defaults or finalize a plan until I have explicitly answered.
